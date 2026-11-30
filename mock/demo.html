@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="The Muslim Perinatal Lab — research, resources, and community.">
+<title>Muslim Perinatal Lab | Research, Care & Community</title>
+<style>
+:root{
+  --cream:#f8f4ec; --paper:#fffdf8; --sage:#68745d; --sage-dark:#465340;
+  --pink:#d8a2a5; --rose:#b87579; --ink:#34372f; --muted:#77776e;
+  --line:#e7ded2; --gold:#c4a36b; --serif:Georgia,"Times New Roman",serif;
+  --sans:Arial,Helvetica,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);line-height:1.65}
+a{color:inherit}
+.wrap{width:min(1120px,calc(100% - 44px));margin:auto}
+.topbar{padding:14px 0;border-bottom:1px solid var(--line);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--sage-dark)}
+.topbar .wrap{display:flex;justify-content:space-between;gap:16px;align-items:center}
+nav{display:flex;gap:24px;flex-wrap:wrap}
+nav a{text-decoration:none}
+nav a:hover{color:var(--rose)}
+.brand{display:flex;align-items:center;gap:15px;text-decoration:none}
+.brand-mark{width:45px;height:45px;border:1px solid var(--sage);border-radius:50%;display:grid;place-items:center;color:var(--sage);font-family:var(--serif);font-size:23px}
+.brand-name{font-family:var(--serif);font-size:18px;letter-spacing:.02em;line-height:1.15}
+.brand-sub{display:block;font:10px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-top:5px}
+.hero{padding:78px 0 70px;position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"";position:absolute;pointer-events:none;border:1px solid #d9cbb9;border-radius:50%;width:360px;height:360px;opacity:.45}
+.hero:before{right:-130px;top:-190px}
+.hero:after{left:-250px;bottom:-250px;width:460px;height:460px}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center;position:relative;z-index:1}
+.eyebrow{color:var(--rose);font-size:11px;text-transform:uppercase;letter-spacing:.2em;font-weight:bold}
+h1,h2,h3{font-family:var(--serif);font-weight:normal;line-height:1.15}
+h1{font-size:clamp(42px,6vw,72px);margin:17px 0 20px;max-width:690px}
+h1 em{color:var(--sage);font-weight:normal}
+.lede{font-family:var(--serif);font-size:20px;color:#626257;max-width:590px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-block;padding:12px 20px;border:1px solid var(--sage);text-decoration:none;font-size:12px;letter-spacing:.1em;text-transform:uppercase;transition:.2s}
+.btn.primary{background:var(--sage);color:white}
+.btn:hover{background:var(--sage-dark);color:white}
+.hero-art{min-height:390px;background:#e8ded0;border-radius:48% 48% 8px 8px;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.hero-art:before{content:"";position:absolute;inset:18px;border:1px solid rgba(104,116,93,.5);border-radius:48% 48% 5px 5px}
+.art-inner{text-align:center;padding:40px;position:relative;z-index:1}
+.art-flower{font-size:76px;color:var(--sage);line-height:1}
+.arabic{font-family:var(--serif);font-size:34px;color:var(--sage-dark);direction:rtl;margin:20px 0 8px}
+.art-caption{font-family:var(--serif);font-style:italic;color:#68695e}
+.section{padding:76px 0}
+.section.white{background:var(--paper)}
+.section-head{max-width:680px;margin-bottom:36px}
+h2{font-size:clamp(32px,4vw,46px);margin:10px 0 15px}
+.section-intro{color:var(--muted);max-width:650px}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:start}
+.pullquote{background:#e9e4d7;padding:34px;border-left:3px solid var(--rose);font:italic 24px/1.45 var(--serif);color:var(--sage-dark)}
+.pullquote small{display:block;font:11px var(--sans);letter-spacing:.12em;text-transform:uppercase;margin-top:18px;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--paper);border:1px solid var(--line);padding:25px;min-height:220px}
+.card .num{font:italic 15px var(--serif);color:var(--rose)}
+.card h3{font-size:25px;margin:14px 0 10px}
+.card p{color:var(--muted);font-size:14px}
+.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.person{background:var(--paper);border:1px solid var(--line);padding:18px}
+.portrait{height:190px;background:linear-gradient(145deg,#e8d7cc,#c8cdbb);display:grid;place-items:center;color:#68745d;font:50px var(--serif)}
+.person h3{font-size:22px;margin:15px 0 2px}
+.role{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--rose)}
+.person p{font-size:13px;color:var(--muted)}
+.publication{padding:19px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:120px 1fr;gap:25px}
+.pub-type{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--rose)}
+.publication h3{font-size:21px;margin:0 0 6px}
+.publication p{font-size:13px;color:var(--muted);margin:0}
+.join{background:var(--sage-dark);color:#fff;padding:65px 0}
+.join h2{color:#fff}
+.join p{color:#e1e3d9;max-width:650px}
+.join .btn{border-color:#e4e5dc;color:#fff}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.contact-box{background:#eee7dc;padding:28px}
+.contact-box a{color:var(--sage-dark)}
+footer{background:#343a30;color:#e8e5da;padding:25px 0;font-size:12px}
+footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.note{font-size:11px;color:var(--muted);margin-top:20px}
+@media(max-width:760px){
+ .topbar .wrap{align-items:flex-start;flex-direction:column}
+ nav{gap:13px;font-size:11px}
+ .hero{padding:55px 0}
+ .hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
+ .hero-art{min-height:300px}
+ .cards,.team-grid{grid-template-columns:1fr}
+ .publication{grid-template-columns:1fr;gap:5px}
+ .section{padding:55px 0}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#home" aria-label="Muslim Perinatal Lab home">
+      <span class="brand-mark">م</span>
+      <span class="brand-name">Muslim Perinatal Lab<span class="brand-sub">Research · Care · Community</span></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a><a href="#research">Research</a><a href="#team">People</a>
+      <a href="#publications">Publications</a><a href="#resources">Resources</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="home">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Welcome to the Muslim Perinatal Lab</div>
+      <h1>Understanding Muslim maternal experiences, <em>together.</em></h1>
+      <p class="lede">We explore perinatal mental health and the diverse experiences of Muslim women through culturally responsive research, collaboration, and community engagement.</p>
+      <div class="actions"><a class="btn primary" href="#research">Explore our research</a><a class="btn" href="#contact">Connect with the lab</a></div>
+    </div>
+    <div class="hero-art" aria-label="Decorative botanical-inspired artwork">
+      <div class="art-inner">
+        <div class="art-flower">❀</div>
+        <div class="arabic">الأمومة رحمة</div>
+        <div class="art-caption">Motherhood, care, and the many stories in between.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section white" id="about">
+  <div class="wrap about-grid">
+    <div>
+      <div class="eyebrow">Who we are</div>
+      <h2>Research rooted in lived experience.</h2>
+      <p>The Muslim Perinatal Lab is dedicated to advancing understanding of Muslim maternal mental health and perinatal experiences. We recognize that pregnancy, childbirth, and the transition to motherhood are shaped by intersecting religious, cultural, relational, and social contexts.</p>
+      <p>Our work seeks to address gaps in research, amplify diverse experiences, and inform equitable, culturally grounded approaches to perinatal mental health care and support.</p>
+    </div>
+    <aside class="pullquote">“Every mother’s story is shaped by the worlds, relationships, and beliefs she carries with her.”<small>Our guiding perspective</small></aside>
+  </div>
+</section>
+
+<section class="section" id="research">
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">What we study</div><h2>Our research</h2><p class="section-intro">Our research examines the many factors that shape Muslim women's perinatal experiences. Replace these sample areas with the lab's current projects and priorities.</p></div>
+    <div class="cards">
+      <article class="card"><span class="num">01 / Mental health</span><h3>Perinatal wellbeing</h3><p>Understanding perinatal mental health, psychosocial stressors, resilience, and access to support among Muslim women.</p></article>
+      <article class="card"><span class="num">02 / Culture & faith</span><h3>Faith and lived experience</h3><p>Exploring how religious beliefs, cultural practices, and personal meaning shape pregnancy, birth, and motherhood.</p></article>
+      <article class="card"><span class="num">03 / Systems & support</span><h3>Care and community</h3><p>Identifying opportunities to strengthen culturally responsive care, family and community support, and equitable services.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section white" id="team">
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">The people behind the research</div><h2>Meet our team</h2><p class="section-intro">We bring together researchers, students, clinicians, and collaborators committed to improving understanding of Muslim perinatal experiences.</p></div>
+    <div class="team-grid">
+      <article class="person"><div class="portrait">✿</div><h3>[Principal Investigator]</h3><div class="role">Principal Investigator</div><p>[Add a short biography, research interests, and relevant links.]</p></article>
+      <article class="person"><div class="portrait">❀</div><h3>[Lab Coordinator]</h3><div class="role">Project Coordinator</div><p>[Add a short biography, role in the lab, and research interests.]</p></article>
+      <article class="person"><div class="portrait">✾</div><h3>[Research Team]</h3><div class="role">Research Assistants & Collaborators</div><p>[Introduce the students and collaborators who contribute to the lab.]</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="publications">
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Our contributions</div><h2>Selected publications</h2><p class="section-intro">Explore scholarship from our lab and collaborators. Add complete citations and links once publication details are confirmed.</p></div>
+    <div class="publication"><div class="pub-type">Journal article</div><div><h3>[Publication title]</h3><p>[Author(s)] · [Journal, year] · <a href="#">Read article ↗</a></p></div></div>
+    <div class="publication"><div class="pub-type">Research</div><div><h3>[Publication or manuscript title]</h3><p>[Author(s)] · [Status or journal, year] · <a href="#">Learn more ↗</a></p></div></div>
+    <div class="publication"><div class="pub-type">Resources</div><div><h3>[Report, presentation, or community resource]</h3><p>[Brief description] · <a href="#">View resource ↗</a></p></div></div>
+  </div>
+</section>
+
+<section class="join" id="resources">
+  <div class="wrap">
+    <div class="eyebrow" style="color:#e4c5c0">Learn and connect</div>
+    <h2>Research is stronger when it is shared.</h2>
+    <p>Find information about our work, community resources, opportunities to collaborate, and ways to learn more about Muslim perinatal mental health.</p>
+    <div class="actions"><a class="btn" href="#contact">Get in touch</a><a class="btn" href="#">Explore resources</a></div>
+  </div>
+</section>
+
+<section class="section white" id="contact">
+  <div class="wrap contact-grid">
+    <div><div class="eyebrow">Get in touch</div><h2>Let's connect.</h2><p>We welcome inquiries about research, collaboration, student opportunities, and our work to support Muslim maternal wellbeing.</p></div>
+    <div class="contact-box">
+      <strong>Muslim Perinatal Lab</strong>
+      <p>[Department / Institution]<br>[City, State]</p>
+      <p>Email: <a href="mailto:[lab-email]">[lab-email]</a></p>
+      <p>Follow: <a href="#">[Instagram / LinkedIn]</a></p>
+      <p class="note">Replace bracketed text, sample copy, and placeholder links before publishing. Confirm institutional branding and approved contact information.</p>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><span>© [Year] Muslim Perinatal Lab</span><span>Research · Care · Community</span></div></footer>
+</body>
+</html>
