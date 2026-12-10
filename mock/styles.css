@@ -853,10 +853,10 @@ body {
 }
 .hero-piece {
   display: block;
-  width: min(100%, 520px);
+  width: min(100%, 560px);
   height: auto;
   margin-inline: auto;
-  mix-blend-mode: multiply;
+  background: transparent;
 }
 
 .nav-brand {
